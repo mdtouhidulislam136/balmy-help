@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balmy theme help</title>
+<meta name="description" content="Set up and use the Balmy theme for Shopify: home page sections, product pages, the bag, colors, menus and support.">
+<style>
+:root{--page:#f6f7f4;--ink:#1d2a26;--accent:#24473c;--mist:#dfe5e2;--line:#c5cbc6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--mist);padding:clamp(2.5rem,7vw,5rem) 0}
+.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:0 0 .75rem;font-weight:500}
+h2{font-size:1.9rem;font-weight:500;margin:0 0 1rem}
+h3{font-size:1.2rem;margin:2.25rem 0 .5rem}
+p,ul,ol{margin:0 0 1rem;max-width:42rem}
+li{margin-bottom:.35rem}
+header p{margin:0;font-size:1.15rem}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:#fff;padding:.7rem 1rem}
+.skip:focus{top:1rem}
+.layout{display:grid;gap:3rem;padding-block:3rem 5rem}
+nav ul{list-style:none;padding:0;margin:0}
+nav a{display:block;padding:.35rem 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding-bottom:3rem;margin-bottom:3rem;border-bottom:1px solid var(--line)}
+section:last-child{border:0;margin:0;padding:0}
+.table{overflow-x:auto;margin-bottom:1rem}
+table{border-collapse:collapse;width:100%;max-width:46rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem 1rem .65rem 0;border-bottom:1px solid var(--line)}
+.note{background:var(--mist);padding:1rem 1.25rem;max-width:42rem}
+.button{display:inline-block;background:var(--accent);color:#fff;padding:.85rem 1.5rem;border-radius:3px;text-decoration:none;font-weight:600}
+.button:hover{background:var(--ink)}
+@media (min-width:56rem){.layout{grid-template-columns:13rem 1fr}nav{position:sticky;top:1.5rem;align-self:start}}
+</style>
+</head>
+<body>
+<a class="skip" href="#start">Skip to content</a>
+<header><div class="wrap"><h1>Balmy theme help</h1><p>Everything you need to set up your shop with Balmy.</p></div></header>
+<div class="wrap layout">
+<nav aria-label="Help topics"><ul>
+<li><a href="#start">Get started</a></li><li><a href="#look">Logo, colors and fonts</a></li><li><a href="#menus">Header and footer</a></li><li><a href="#home">Home page sections</a></li><li><a href="#product">Product pages</a></li><li><a href="#bag">Bag and free delivery</a></li><li><a href="#collections">Collections and search</a></li><li><a href="#pages">Contact page and blog</a></li><li><a href="#updates">Theme updates</a></li><li><a href="#faq">Questions</a></li><li><a href="#support">Get support</a></li>
+</ul></nav>
+<main>
+<section id="start"><h2>Get started</h2>
+<ol><li>In your Shopify admin, go to <strong>Online Store &gt; Themes</strong>.</li><li>Find Balmy and click <strong>Customize</strong>. This opens the theme editor.</li><li>Choose a section on the left to change its text, products and pictures.</li><li>Click <strong>Save</strong>.</li><li>When you are happy with your shop, go back to <strong>Themes</strong> and publish Balmy.</li></ol>
+<p>A good order to work in: logo and colors, menus, home page, product page, then the bag.</p>
+<p class="note">The bottles and jars you see at first are placeholders. They disappear when you choose your own products.</p></section>
+
+<section id="look"><h2>Logo, colors and fonts</h2>
+<p>Open <strong>Theme settings</strong> in the theme editor.</p>
+<h3>Logo and favicon</h3><p>Upload your <strong>Logo</strong> and set the <strong>Logo width</strong>. Without a logo, Balmy shows your shop name. The <strong>Favicon</strong> is the small picture in the browser tab; use a 32 x 32px .png file.</p>
+<h3>Colors</h3><div class="table"><table><thead><tr><th scope="col">Setting</th><th scope="col">Where you see it</th></tr></thead><tbody><tr><td>Page</td><td>The background and text on most of your shop</td></tr><tr><td>Buttons</td><td>Main buttons, such as Add to bag</td></tr><tr><td>Highlights</td><td>Small details, such as the number on the bag and the Sale label</td></tr><tr><td>Walls 1, 2 and 3</td><td>The soft colors behind products and in larger sections</td></tr></tbody></table></div>
+<p>Each background has its own text color. Keep a strong difference between the two so that everyone can read your shop.</p>
+<h3>Typography</h3><p>Choose one font for <strong>Headings</strong> and one for <strong>Body</strong>. Use <strong>Heading size scale</strong> to make all headings larger or smaller.</p>
+<h3>Social media</h3><p>Paste the full link to each profile. Icons appear in the footer only for the links you fill in.</p></section>
+
+<section id="menus"><h2>Header and footer</h2>
+<p>Create menus in your Shopify admin under <strong>Content &gt; Menus</strong>, then choose them in the Header and Footer sections. Menus can have up to three levels.</p>
+<h3>Announcement bar</h3><p>Write one short message and add a link if you want it to be clickable.</p>
+<h3>Footer</h3><p><strong>Show payment icons</strong> displays the payment methods your shop accepts. <strong>Show Follow on Shop</strong> needs Shop Pay to be active in your store.</p>
+<h3>Country and language</h3><p>The country and language selectors appear in the footer when your shop has more than one. Add countries under <strong>Markets</strong> and languages under <strong>Settings &gt; Languages</strong> in your Shopify admin.</p></section>
+
+<section id="home"><h2>Home page sections</h2>
+<p>To add a section, click <strong>Add section</strong> in the theme editor. Drag sections to change their order.</p>
+<h3>Hero with products</h3><p>Choose up to four products to stand in the window light. Pictures with a transparent background work best. To use a photo instead of the window light, add a <strong>Background image</strong>.</p>
+<h3>Featured collection</h3><p>Choose a collection and how many products to show.</p>
+<h3>Product routine</h3><p>Shoppers switch between morning and evening and add every step to the bag at once.</p><ol><li>Add a <strong>Step</strong> for each product.</li><li>Under <strong>When</strong>, choose Morning, Evening, or Morning and evening.</li><li>Name the step, explain how to use the product, and choose the product.</li></ol>
+<h3>Routine guide</h3><p>Shoppers choose how their skin feels and how many steps they want, and see a matching set of products.</p><ol><li>Add a <strong>Skin type</strong> for each answer, up to six.</li><li>Write one line of advice.</li><li>Choose up to four products in the order they are used. The first products are kept when a shopper asks for fewer steps.</li></ol>
+<h3>Ingredient list</h3><p>For each ingredient, add its everyday name, the name on the label and what it is for.</p>
+<h3>Collection links</h3><p>Large text links to collections, for example one for each skin need. Add up to eight.</p>
+<h3>Image with text</h3><p>Tell a short story beside a picture. Until you add an image, Balmy draws a swipe of cream in the <strong>Cream color</strong> you choose.</p>
+<h3>More sections</h3><p>You can also add Featured product, FAQ, Blog posts, Newsletter, Contact form, Apps and Custom Liquid.</p></section>
+
+<section id="product"><h2>Product pages</h2>
+<p>In the theme editor, choose <strong>Products &gt; Default product</strong> from the menu at the top. Every part of the page is a block you can move, hide or remove.</p>
+<h3>Variant pictures</h3><p>Give each variant its own picture in the product's page in your Shopify admin. The picture changes when a shopper chooses that variant.</p>
+<h3>Delivery and returns</h3><p>Say what your cheapest delivery costs and how long it takes. The returns link appears when you have a refund policy under <strong>Settings &gt; Policies</strong>.</p>
+<h3>Collapsible text</h3><p>Use this for text that is the same on every product, such as your delivery details. Put directions and ingredients for one product in that product's description.</p>
+<h3>Pairs well with</h3><p>Choose complementary products for each product in Shopify's free <a href="https://apps.shopify.com/search-and-discovery" rel="nofollow">Search &amp; Discovery</a> app. The block stays hidden until you do.</p>
+<h3>Gift cards</h3><p>Turn on <strong>Let shoppers email gift cards</strong> in the Buy buttons block to let shoppers send a gift card to someone else, with a message and a date.</p>
+<h3>Star ratings</h3><p>Ratings appear when your review app saves them in Shopify's standard rating metafields. Ask your review app's support team if you are not sure.</p></section>
+
+<section id="bag"><h2>Bag and free delivery</h2>
+<p>The bag opens at the side of the page when a shopper adds a product. Find its settings under <strong>Cart drawer</strong> in the theme editor.</p>
+<h3>Free delivery message</h3><p>Enter an amount in <strong>Free delivery from</strong> to show shoppers how much more they need to spend. Enter 0 to hide it.</p>
+<p class="note">This only shows a message. You also need to create the same free rate in <strong>Settings &gt; Shipping and delivery</strong>.</p>
+<h3>Little extras</h3><p>Choose up to three samples or small products to suggest in the bag.</p>
+<h3>Order note</h3><p>Turn <strong>Show order note</strong> on or off in the Cart section of the cart page.</p></section>
+
+<section id="collections"><h2>Collections and search</h2>
+<h3>Filters</h3><p>Choose which filters appear in Shopify's free <a href="https://apps.shopify.com/search-and-discovery" rel="nofollow">Search &amp; Discovery</a> app.</p>
+<h3>Products per page</h3><p>Show between 8 and 48 products on each collection page.</p>
+<h3>Collection picture</h3><p>If a collection has an image, it appears as a wide banner. Use a landscape picture at least 2400px wide with the subject in the middle.</p>
+<h3>Add to bag buttons</h3><p>Products with one version can be added to the bag from the collection page. Products with options show <strong>View product</strong>, so shoppers can choose first.</p></section>
+
+<section id="pages"><h2>Contact page and blog</h2>
+<h3>Contact page</h3><ol><li>Go to <strong>Online Store &gt; Pages</strong> and open or create your contact page.</li><li>Under <strong>Template</strong>, choose <strong>contact</strong>.</li><li>Click <strong>Save</strong>.</li></ol><p>Messages are sent to your shop's email address.</p>
+<h3>Blog</h3><p>Add an image and an excerpt to each post. Both appear on your blog page. To show posts on your home page, add the <strong>Blog posts</strong> section.</p></section>
+
+<section id="updates"><h2>Theme updates</h2>
+<p>Shopify tells you in <strong>Online Store &gt; Themes</strong> when a new version of Balmy is ready. Updates are free. Shopify adds the new version as a separate copy, so you can check it before you publish it.</p>
+<p>If you have edited the theme's code, check that your changes are in the new copy too.</p></section>
+
+<section id="faq"><h2>Questions</h2>
+<h3>Why do I still see drawings instead of my products?</h3><p>That section has no products chosen yet. Select it in the theme editor and choose a product or collection.</p>
+<h3>Why does the country selector show only a few countries?</h3><p>It lists the countries your shop sells to. Add more under <strong>Markets</strong> in your Shopify admin.</p>
+<h3>Why is a product missing from a routine?</h3><p>Check that the product is active and available on your online store. Products that are out of stock stay in the routine, marked as sold out, and are not added to the bag.</p>
+<h3>Can I use Balmy if I don't sell skincare?</h3><p>Yes. Every heading and label in the home page sections can be changed, and you can remove any section you do not need.</p>
+<h3>Can I change the code?</h3><p>Yes, but duplicate your theme first in <strong>Online Store &gt; Themes</strong>. We cannot support custom code. If you need help with it, consider hiring a <a href="https://www.shopify.com/partners/directory" rel="nofollow">Shopify Partner</a>.</p></section>
+
+<section id="support"><h2>Get support</h2>
+<p>We answer within two business days.</p>
+<h3>What we help with</h3><ul><li>Questions about Balmy's settings and features</li><li>Problems and bugs in the theme</li></ul>
+<h3>What we can't help with</h3><ul><li>Custom design or code changes</li><li>Problems caused by apps or edited code</li><li>Questions about your Shopify account, payments or billing. Please contact <a href="https://help.shopify.com" rel="nofollow">Shopify Support</a>.</li></ul>
+<h3>Before you write</h3><p>Please have your store address ready, such as storename.myshopify.com, and a screenshot of the problem.</p>
+<p><a class="button" href="https://tally.so/r/X5q7qg">Contact support</a></p></section>
+</main></div>
+</body></html>
